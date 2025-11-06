@@ -1,0 +1,256 @@
+hebert-dufresne_stochastic_2025:
+  title: "Stochastic diffusion with approximate master equations with mean-field limits"
+  authors:
+    - Laurent Hébert-Dufresne
+    - Matthew M. Kling
+    - Samuel F. Rosenblatt
+    - Stephanie N. Miller
+    - P. Alexander Burnham
+    - NWL
+    - Nicholas J. Gotelli
+    - Brian J. McGill
+  year: 2025
+  venue: Royal Society Open Science
+  published_url: https://doi.org/10.1098/rsos.250726
+  pdf: /assets/docs/publications/2025_RSOS_stochastic.pdf
+  preprint: http://arxiv.org/abs/2408.07755
+  code: https://github.com/nwlandry/mean-FLAME
+
+landry_correction_2025:
+  title: "Correction to: The simpliciality of higher-order networks"
+  authors:
+    - NWL
+    - Jean-Gabriel Young
+    - Nicole Eikmeier
+  year: 2025
+  venue: EPJ Data Science
+  published_url: https://doi.org/10.1140/epjds/s13688-025-00557-7
+  pdf: /assets/docs/publications/2025_EPJDataSci_correction.pdf
+
+coll_hif_2025:
+  title: "HIF: The hypergraph interchange format for higher-order networks"
+  authors:
+    - Martín Coll
+    - Cliff A. Joslyn
+    - NWL
+    - Quintino Francesco Lotito
+    - Audun Myers
+    - Joshua Pickard
+    - Brenda Praggastis
+    - Przemysław Szufel
+  year: 2025
+  preprint: https://arxiv.org/abs/2507.11520
+  code: https://github.com/pszufe/HIF-standard
+
+smith_blue_2025:
+  title: "A Blue Start: A large-scale pairwise and higher-order social network dataset"
+  authors:
+    - Alyssa Smith
+    - Ilya Amburg
+    - Sagar Kumar
+    - Brooke Foucault Welles
+    - NWL
+  year: 2025
+  preprint: https://arxiv.org/abs/2505.11608
+  code: https://github.com/nwlandry/a-blue-start
+
+hebert-dufresne_governance_2025:
+  title: "Governance as a complex, networked, democratic, satisfiability problem"
+  authors:
+    - Laurent Hébert-Dufresne
+    - NWL
+    - Juniper Lovato
+    - Jonathan St-Onge
+    - Jean-Gabriel Young
+    - Marie-Ève Couture-Ménard
+    - Stéphane Bernatchez
+    - Catherine Choquette
+    - Alan A. Cohen
+  year: 2025
+  venue: npj Complexity
+  published_url: https://doi.org/10.1038/s44260-025-00041-3
+  pdf: /assets/docs/publications/2025_npjComplexity_governance.pdf
+  preprint: https://arxiv.org/abs/2412.03421
+  code: https://github.com/nwlandry/governance
+
+landry_theoretical_2024:
+  title: "A theoretical framework for reservoir computing on networks of organic electrochemical transistors"
+  authors:
+    - NWL
+    - Beckett R. Hyde
+    - Jake C. Perez
+    - Sean E. Shaheen
+    - Juan G. Restrepo
+  year: 2024
+  preprint: http://arxiv.org/abs/2408.09223
+  code: https://github.com/Signed-B/reservoir-computing-on-OECTs
+
+landry_reconstructing_2024:
+  title: "Reconstructing networks from simple and complex contagions"
+  authors:
+    - NWL
+    - Will Thompson
+    - Laurent Hébert-Dufresne
+    - Jean-Gabriel Young
+  year: 2024
+  venue: Physical Review E
+  published_url: https://doi.org/10.1103/PhysRevE.110.L042301
+  pdf: /assets/docs/publications/2024_PhysRevE_reconstructing.pdf
+  preprint: https://doi.org/10.48550/arXiv.2405.00129
+  code: https://github.com/nwlandry/complex-network-reconstruction
+
+
+landry_simpliciality_2024:
+  title: "The simpliciality of higher-order networks"
+  authors:
+    - NWL
+    - Jean-Gabriel Young
+    - Nicole Eikmeier
+  year: 2024
+  venue: EPJ Data Science
+  published_url: https://doi.org/10.1140/epjds/s13688-024-00458-1
+  pdf: /assets/docs/publications/2024_EPJDataSci_simpliciality.pdf
+  preprint: https://doi.org/10.48550/arXiv.2308.13918
+  code: https://github.com/nwlandry/the-simpliciality-of-higher-order-networks
+
+
+landry_filtering_2024:
+  title: "Filtering higher-order datasets"
+  authors:
+    - NWL
+    - Ilya Amburg
+    - Mirah Shi
+    - Sinan G. Aksoy
+  year: 2024
+  venue: >
+   Journal of Physics: Complexity
+  published_url: https://doi.org/10.1088/2632-072X/ad253a
+  pdf: /assets/docs/publications/2024_JPhysComp_filtering.pdf
+  preprint: https://doi.org/10.48550/arXiv.2305.06910
+  code: https://github.com/nwlandry/filtering-higher-order-datasets
+
+landry_opinion_2023:
+  title: "Opinion disparity in hypergraphs with community structure"
+  authors:
+    - NWL
+    - Juan G. Restrepo
+  year: 2023
+  venue: Physical Review E
+  published_url: https://doi.org/10.1103/PhysRevE.108.034311
+  pdf: /assets/docs/publications/2023_PhysRevE_opinion.pdf
+  preprint: https://doi.org/10.48550/arXiv.2302.13967
+  code: https://github.com/nwlandry/opinion-disparity-in-hypergraphs
+
+landry_xgi_2023:
+  title: "XGI: A Python package for higher-order interaction networks"
+  authors:
+    - NWL
+    - Maxime Lucas
+    - Iacopo Iacopini
+    - Giovanni Petri
+    - Alice C. Schwarze
+    - Alice Patania
+    - Leo Torres
+  year: 2023
+  venue: Journal of Open Source Software
+  published_url: https://doi.org/10.21105/joss.05162
+  pdf: /assets/docs/publications/2023_JOSS_XGI.pdf
+  code: https://github.com/xgi-org/xgi
+
+landry_limitations_2023:
+  title: "On limitations of uniplex networks for modeling multiplex contagion"
+  authors:
+    - NWL
+    - jimi adams
+  year: 2023
+  venue: PLoS ONE
+  published_url: https://doi.org/10.1371/journal.pone.0279345
+  pdf: /assets/docs/publications/2023_PLoSONE_limitations.pdf
+  preprint: https://doi.org/10.48550/arXiv.2204.12348
+  code: https://github.com/nwlandry/multiplex-contagion
+
+landry_hypergraph_2022:
+  title: "Hypergraph assortativity: a dynamical systems perspective"
+  authors:
+    - NWL
+    - Juan G. Restrepo
+  year: 2022
+  venue: Chaos
+  published_url: https://doi.org/10.1063/5.0086905
+  pdf: /assets/docs/publications/2022_Chaos_hypergraph.pdf
+  preprint: https://doi.org/10.48550/arXiv.2109.01099
+  code: https://github.com/nwlandry/hypergraph-assortativity
+
+landry_effect_2021:
+  title: "Effect of time-dependent infectiousness on epidemic dynamics"
+  authors:
+    - NWL
+  year: 2021
+  venue: Physical Review E
+  published_url: https://doi.org/10.1103/PhysRevE.104.064302
+  pdf: /assets/docs/publications/2021_PhysRevE_effect.pdf
+  preprint: https://doi.org/10.48550/arXiv.2106.10384
+  code: https://github.com/nwlandry/time-dependent-infectiousness
+
+landry_effect_2020:
+  title: "The effect of heterogeneity on hypergraph contagion models"
+  authors:
+    - NWL
+    - Juan G. Restrepo
+  year: 2020
+  venue: Chaos
+  published_url: https://doi.org/10.1063/5.0020034
+  pdf: /assets/docs/publications/2020_Chaos_effect.pdf
+  preprint: https://doi.org/10.48550/arXiv.2006.15453
+  code: https://github.com/nwlandry/SimplexSIS
+
+landry_delineation_2015:
+  title: "Delineation of First-Order Elastic Property Closures for Hexagonal Metals Using Fast Fourier Transforms"
+  authors:
+    - NWL
+    - Marko Knezevic
+  year: 2015
+  venue: Materials
+  published_url: https://dx.doi.org/10.3390/ma8095303
+  pdf: /assets/docs/publications/2015_Materials_delineation.pdf
+
+knezevic_procedures_2015:
+  title: "Procedures for reducing large datasets of crystal orientations using generalized spherical harmonics"
+  authors:
+    - Marko Knezevic
+    - NWL
+  year: 2015
+  venue: Mechanics of Materials
+  published_url: https://doi.org/10.1016/j.mechmat.2015.04.014
+  pdf: /assets/docs/publications/2015_MechOfMat_procedures.pdf
+
+knezevic_towards_2014:
+  title: "Towards Computationally Tractable Simulations of Metal Forming Processes With Evolving Microstructures"
+  authors:
+    - Marko Knezevic
+    - Daniel J. Savage
+    - NWL
+  year: 2014
+  venue: Proceedings of the ASME
+  published_url: https://doi.org/10.1115/MSEC2014-3984
+  pdf: /assets/docs/publications/2014_MSEC_towards.pdf
+
+landry_contagion_2022:
+  title: "Contagion on Complex Systems: Structure and Dynamics"
+  thesis: PhD
+  authors:
+    - NWL
+  year: 2022
+  venue: The University of Colorado at Boulder
+  published_url: https://www.proquest.com/docview/2672014395
+  pdf: /assets/docs/Dissertation_NWL.pdf
+
+landry_computationally_2014:
+  title: "Computationally Efficient Representation of Statistically Described Material Microstructure for Tractable Forming Simulations"
+  thesis: Honors
+  authors:
+    - NWL
+  year: 2014
+  venue: The University of New Hampshire
+  published_url: https://scholars.unh.edu/honors/370/
+  pdf: /assets/docs/Honors_Thesis_NWL.pdf
